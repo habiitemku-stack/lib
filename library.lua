@@ -1,6 +1,6 @@
 local Library = {}
 
-function Library:CreateWindow(title)
+function Library:CreateWindow(Bronx Hub)
     local ScreenGui = Instance.new("ScreenGui")
     ScreenGui.Name = "UILibrary"
     ScreenGui.ResetOnSpawn = false
