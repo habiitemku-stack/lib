@@ -1,8 +1,8 @@
 local Library = {}
 
-function Library:CreateWindow(Bronx Hub)
+function Library:CreateWindow(BronxHub)
     local ScreenGui = Instance.new("ScreenGui")
-    ScreenGui.Name = "UILibrary"
+    ScreenGui.Name = "BronxHub"
     ScreenGui.ResetOnSpawn = false
     ScreenGui.Parent = game:GetService("CoreGui")
 
